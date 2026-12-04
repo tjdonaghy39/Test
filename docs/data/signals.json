@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-04T16:40:39.225Z",
+  "timestamp": "2026-12-04T20:01:04.986Z",
   "marketRegime": "NEUTRAL",
   "sentiment": {
     "vix": {
-      "value": 20.37,
+      "value": 20.33,
       "band": "ELEVATED",
       "score": -1,
       "trendBonus": 0
     },
     "gspc": {
-      "value": 7329.24,
-      "ma200": 7367.42,
-      "ratio": 0.9948,
+      "value": 7294.33,
+      "ma200": 7367.25,
+      "ratio": 0.9901,
       "score": 0,
       "bearCross": false
     },
     "tnx": {
-      "value": 5.008,
-      "change21d": 0.171,
+      "value": 5.028,
+      "change21d": 0.191,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
@@ -30,22 +30,22 @@
       "ticker": "IWFQ.L",
       "name": "iShares MSCI World Quality Factor UCITS ETF",
       "currency": "GBp",
-      "price": 6723,
-      "priceGBP": 6723,
-      "marketState": "POST",
+      "price": 6726,
+      "priceGBP": 6726,
+      "marketState": "POSTPOST",
       "returns": {
-        "1W": 0.75,
-        "1M": 0.89,
-        "3M": 1.71
+        "1W": 0.79,
+        "1M": 0.93,
+        "3M": 1.75
       },
       "technicals": {
-        "rsi14": 52,
+        "rsi14": 52.2,
         "macd": {
-          "macd": 0.6829,
-          "signal": -18.1526,
-          "histogram": 18.8355
+          "macd": 0.9222,
+          "signal": -18.1047,
+          "histogram": 19.0269
         },
-        "priceVs50dma": -0.2,
+        "priceVs50dma": -0.16,
         "priceVs200dma": null
       },
       "scores": {
@@ -60,7 +60,7 @@
       "reasons": [
         "Above-average relative performance vs peers",
         "1-month return: +0.9%",
-        "3-month return: +1.7%",
+        "3-month return: +1.8%",
         "RSI 52 — neutral zone",
         "MACD positive but decelerating — watch for reversal"
       ],
@@ -255,7 +255,7 @@
           6759,
           6766,
           6770,
-          6723
+          6726
         ],
         "rsiDates": [
           "2026-08-14",
@@ -419,7 +419,7 @@
           54.73,
           55.11,
           55.34,
-          51.97
+          52.17
         ],
         "macdHistory": [
           {
@@ -763,9 +763,9 @@
             "histogram": 20.777824171141205
           },
           {
-            "macd": 0.6828647319835,
-            "signal": -18.152586582168066,
-            "histogram": 18.835451314151566
+            "macd": 0.9221809712998947,
+            "signal": -18.104723334304786,
+            "histogram": 19.02690430560468
           }
         ]
       }
@@ -774,30 +774,30 @@
       "ticker": "IWFV.L",
       "name": "iShares MSCI World Value Factor UCITS ETF",
       "currency": "GBp",
-      "price": 5842,
-      "priceGBP": 5842,
-      "marketState": "POST",
+      "price": 5841,
+      "priceGBP": 5841,
+      "marketState": "POSTPOST",
       "returns": {
-        "1W": 3.4,
-        "1M": 2.8,
-        "3M": -5.01
+        "1W": 3.38,
+        "1M": 2.78,
+        "3M": -5.02
       },
       "technicals": {
-        "rsi14": 55.1,
+        "rsi14": 55,
         "macd": {
-          "macd": -16.997,
-          "signal": -59.2902,
-          "histogram": 42.2932
+          "macd": -17.0768,
+          "signal": -59.3062,
+          "histogram": 42.2294
         },
-        "priceVs50dma": -0.28,
+        "priceVs50dma": -0.3,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 1.5,
+        "relative": 1.45,
         "momentum": 2,
         "technical": 2,
         "sentimentAdjusted": -0.5,
-        "total": 5
+        "total": 4.95
       },
       "signal": "BUY",
       "confidence": "MEDIUM",
@@ -999,7 +999,7 @@
           5784,
           5824,
           5868,
-          5842
+          5841
         ],
         "rsiDates": [
           "2026-08-14",
@@ -1163,7 +1163,7 @@
           52.85,
           54.66,
           56.64,
-          55.11
+          55.05
         ],
         "macdHistory": [
           {
@@ -1507,9 +1507,9 @@
             "histogram": 40.16051872111271
           },
           {
-            "macd": -16.996984809953574,
-            "signal": -59.29023036553347,
-            "histogram": 42.293245555579894
+            "macd": -17.076756889724493,
+            "signal": -59.30618478148765,
+            "histogram": 42.22942789176316
           }
         ]
       }
@@ -1518,22 +1518,22 @@
       "ticker": "IWFM.L",
       "name": "iShares MSCI World Momentum Factor UCITS ETF",
       "currency": "GBp",
-      "price": 7833,
-      "priceGBP": 7833,
-      "marketState": "POST",
+      "price": 7840,
+      "priceGBP": 7840,
+      "marketState": "POSTPOST",
       "returns": {
-        "1W": 5.49,
-        "1M": 4.45,
-        "3M": -10.05
+        "1W": 5.59,
+        "1M": 4.55,
+        "3M": -9.97
       },
       "technicals": {
-        "rsi14": 51.5,
+        "rsi14": 51.6,
         "macd": {
-          "macd": -102.806,
-          "signal": -188.5684,
-          "histogram": 85.7624
+          "macd": -102.2476,
+          "signal": -188.4567,
+          "histogram": 86.2091
         },
-        "priceVs50dma": -4.04,
+        "priceVs50dma": -3.95,
         "priceVs200dma": null
       },
       "scores": {
@@ -1549,7 +1549,7 @@
         "Above-average relative performance vs peers",
         "1-month return: +4.5%",
         "3-month return: -10.0%",
-        "RSI 51 — neutral zone",
+        "RSI 52 — neutral zone",
         "MACD histogram positive and widening — bullish acceleration"
       ],
       "chartData": {
@@ -1743,7 +1743,7 @@
           7750,
           7790,
           7918,
-          7833
+          7840
         ],
         "rsiDates": [
           "2026-08-14",
@@ -1907,7 +1907,7 @@
           49.82,
           50.74,
           53.65,
-          51.47
+          51.64
         ],
         "macdHistory": [
           {
@@ -2251,9 +2251,9 @@
             "histogram": 81.61185467057845
           },
           {
-            "macd": -102.80596565142605,
-            "signal": -188.56838120304587,
-            "histogram": 85.76241555161982
+            "macd": -102.24756109302234,
+            "signal": -188.45670029136514,
+            "histogram": 86.2091391983428
           }
         ]
       }
