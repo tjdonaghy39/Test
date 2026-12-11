@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T04:56:50.673Z",
+  "timestamp": "2026-12-11T08:07:47.081Z",
   "marketRegime": "RISK_OFF",
   "sentiment": {
     "vix": {
@@ -32,7 +32,7 @@
       "currency": "GBp",
       "price": 6588,
       "priceGBP": 6588,
-      "marketState": "PREPRE",
+      "marketState": "REGULAR",
       "returns": {
         "1W": -1.46,
         "1M": -0.91,
@@ -760,7 +760,7 @@
       "currency": "GBp",
       "price": 5746,
       "priceGBP": 5746,
-      "marketState": "PREPRE",
+      "marketState": "REGULAR",
       "returns": {
         "1W": -0.67,
         "1M": 1.12,
@@ -1489,7 +1489,7 @@
       "currency": "GBp",
       "price": 7679,
       "priceGBP": 7679,
-      "marketState": "PREPRE",
+      "marketState": "REGULAR",
       "returns": {
         "1W": -0.41,
         "1M": 0.32,
