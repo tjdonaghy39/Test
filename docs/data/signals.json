@@ -1,70 +1,70 @@
 {
-  "timestamp": "2026-12-10T06:20:00.425Z",
-  "marketRegime": "NEUTRAL",
+  "timestamp": "2026-12-11T01:11:07.534Z",
+  "marketRegime": "RISK_OFF",
   "sentiment": {
     "vix": {
-      "value": 20.73,
-      "band": "ELEVATED",
-      "score": -1,
-      "trendBonus": 0
+      "value": 26.23,
+      "band": "HIGH",
+      "score": -2,
+      "trendBonus": -1
     },
     "gspc": {
-      "value": 7258.07,
-      "ma200": 7372.76,
-      "ratio": 0.9844,
-      "score": 0,
-      "bearCross": true
+      "value": 7046.57,
+      "ma200": 7373.26,
+      "ratio": 0.9557,
+      "score": -1,
+      "bearCross": false
     },
     "tnx": {
-      "value": 4.937,
-      "change21d": -0.046,
+      "value": 4.929,
+      "change21d": -0.069,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
     },
-    "composite": -1,
-    "label": "NEUTRAL"
+    "composite": -4,
+    "label": "BEARISH"
   },
   "etfs": [
     {
       "ticker": "IWFQ.L",
       "name": "iShares MSCI World Quality Factor UCITS ETF",
       "currency": "GBp",
-      "price": 6667,
-      "priceGBP": 6667,
+      "price": 6588,
+      "priceGBP": 6588,
       "marketState": "PREPRE",
       "returns": {
         "1W": -1.46,
-        "1M": -0.61,
-        "3M": 1.94
+        "1M": -0.91,
+        "3M": 1.31
       },
       "technicals": {
-        "rsi14": 47.7,
+        "rsi14": 48.2,
         "macd": {
-          "macd": -3.7863,
-          "signal": -12.7122,
-          "histogram": 8.926
+          "macd": -5.0933,
+          "signal": -11.1884,
+          "histogram": 6.0951
         },
-        "priceVs50dma": -1.09,
+        "priceVs50dma": -0.96,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 1.34,
-        "momentum": 0.5,
+        "relative": 1.2,
+        "momentum": 0,
         "technical": 0,
-        "sentimentAdjusted": -0.5,
-        "total": 1.34
+        "sentimentAdjusted": -2,
+        "total": -0.8
       },
       "signal": "SELL",
-      "confidence": "HIGH",
+      "confidence": "LOW",
       "reasons": [
-        "OVERRIDE: S&P 500 crossed below 200dMA — market in bear regime, rotating out",
         "Above-average relative performance vs peers",
-        "1-month return: -0.6%",
-        "3-month return: +1.9%",
+        "1-month return: -0.9%",
+        "3-month return: +1.3%",
         "RSI 48 — neutral zone",
         "MACD positive but decelerating — watch for reversal",
-        "ALERT: S&P 500 crossed below its 200-day MA — bear regime"
+        "S&P 500 below 200dMA — bear market headwinds",
+        "VIX 26.23 — elevated fear, risk appetite suppressed"
       ],
       "chartData": {
         "dates": [
@@ -158,7 +158,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "prices": [
           6613,
@@ -251,7 +252,8 @@
           6770,
           6726,
           6670,
-          6660
+          6660,
+          6667
         ],
         "rsiDates": [
           "2026-08-21",
@@ -330,7 +332,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "rsi": [
           52.93,
@@ -409,7 +412,8 @@
           55.34,
           52.16,
           48.36,
-          47.69
+          47.69,
+          48.23
         ],
         "macdHistory": [
           {
@@ -741,6 +745,11 @@
             "macd": -3.7862524642705466,
             "signal": -12.712216232942055,
             "histogram": 8.925963768671508
+          },
+          {
+            "macd": -5.0933279777800635,
+            "signal": -11.188438581909656,
+            "histogram": 6.095110604129593
           }
         ]
       }
@@ -749,41 +758,42 @@
       "ticker": "IWFV.L",
       "name": "iShares MSCI World Value Factor UCITS ETF",
       "currency": "GBp",
-      "price": 5785,
-      "priceGBP": 5785,
+      "price": 5746,
+      "priceGBP": 5746,
       "marketState": "PREPRE",
       "returns": {
-        "1W": -1.68,
-        "1M": -0.46,
-        "3M": -6.23
+        "1W": -0.67,
+        "1M": 1.12,
+        "3M": -5.6
       },
       "technicals": {
-        "rsi14": 46.8,
+        "rsi14": 52,
         "macd": {
-          "macd": -17.8847,
-          "signal": -44.02,
-          "histogram": 26.1353
+          "macd": -11.7096,
+          "signal": -37.5579,
+          "histogram": 25.8483
         },
-        "priceVs50dma": -2.65,
+        "priceVs50dma": -0.86,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 0.59,
-        "momentum": 1,
-        "technical": -0.5,
-        "sentimentAdjusted": -0.5,
-        "total": 0.59
+        "relative": 2.1,
+        "momentum": 2,
+        "technical": 0,
+        "sentimentAdjusted": -2,
+        "total": 2.1
       },
-      "signal": "SELL",
-      "confidence": "HIGH",
+      "signal": "HOLD",
+      "confidence": "MEDIUM",
       "reasons": [
-        "OVERRIDE: S&P 500 crossed below 200dMA — market in bear regime, rotating out",
-        "Lagging peers — weakest relative performance",
-        "1-month return: -0.5%",
-        "3-month return: -6.2%",
-        "RSI 47 — neutral zone",
+        "Strongest relative performer vs peers across 1W/1M/3M",
+        "1-month return: +1.1%",
+        "3-month return: -5.6%",
+        "RSI 52 — neutral zone",
         "MACD positive but decelerating — watch for reversal",
-        "ALERT: S&P 500 crossed below its 200-day MA — bear regime"
+        "Recent week negative despite positive 1-month — momentum decelerating",
+        "S&P 500 below 200dMA — bear market headwinds",
+        "VIX 26.23 — elevated fear, risk appetite suppressed"
       ],
       "chartData": {
         "dates": [
@@ -877,7 +887,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "prices": [
           5792,
@@ -970,7 +981,8 @@
           5868,
           5841,
           5734,
-          5687
+          5687,
+          5785
         ],
         "rsiDates": [
           "2026-08-21",
@@ -1049,7 +1061,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "rsi": [
           68.95,
@@ -1128,7 +1141,8 @@
           56.66,
           55.07,
           49.2,
-          46.83
+          46.83,
+          52.01
         ],
         "macdHistory": [
           {
@@ -1460,6 +1474,11 @@
             "macd": -17.88469169854943,
             "signal": -44.01998810037476,
             "histogram": 26.13529640182533
+          },
+          {
+            "macd": -11.709638341731988,
+            "signal": -37.55791814864621,
+            "histogram": 25.84827980691422
           }
         ]
       }
@@ -1468,42 +1487,42 @@
       "ticker": "IWFM.L",
       "name": "iShares MSCI World Momentum Factor UCITS ETF",
       "currency": "GBp",
-      "price": 7758,
-      "priceGBP": 7758,
+      "price": 7679,
+      "priceGBP": 7679,
       "marketState": "PREPRE",
       "returns": {
-        "1W": -0.54,
-        "1M": 0.21,
-        "3M": -10.09
+        "1W": -0.41,
+        "1M": 0.32,
+        "3M": -10.26
       },
       "technicals": {
-        "rsi14": 48.4,
+        "rsi14": 49.8,
         "macd": {
-          "macd": -81.8553,
-          "signal": -151.9156,
-          "histogram": 70.0603
+          "macd": -69.2208,
+          "signal": -135.3767,
+          "histogram": 66.1558
         },
-        "priceVs50dma": -5.01,
+        "priceVs50dma": -4.11,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 1.8,
-        "momentum": 2.5,
+        "relative": 1.39,
+        "momentum": 2,
         "technical": -0.5,
-        "sentimentAdjusted": -0.5,
-        "total": 3.3
+        "sentimentAdjusted": -2,
+        "total": 0.89
       },
-      "signal": "SELL",
-      "confidence": "HIGH",
+      "signal": "HOLD",
+      "confidence": "LOW",
       "reasons": [
-        "OVERRIDE: S&P 500 crossed below 200dMA — market in bear regime, rotating out",
         "Above-average relative performance vs peers",
-        "1-month return: +0.2%",
-        "3-month return: -10.1%",
-        "RSI 48 — neutral zone",
+        "1-month return: +0.3%",
+        "3-month return: -10.3%",
+        "RSI 50 — neutral zone",
         "MACD positive but decelerating — watch for reversal",
         "Recent week negative despite positive 1-month — momentum decelerating",
-        "ALERT: S&P 500 crossed below its 200-day MA — bear regime"
+        "S&P 500 below 200dMA — bear market headwinds",
+        "VIX 26.23 — elevated fear, risk appetite suppressed"
       ],
       "chartData": {
         "dates": [
@@ -1597,7 +1616,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "prices": [
           8374,
@@ -1690,7 +1710,8 @@
           7918,
           7840,
           7704,
-          7708
+          7708,
+          7758
         ],
         "rsiDates": [
           "2026-08-21",
@@ -1769,7 +1790,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-07",
-          "2026-12-08"
+          "2026-12-08",
+          "2026-12-09"
         ],
         "rsi": [
           56.57,
@@ -1848,7 +1870,8 @@
           53.66,
           51.65,
           48.27,
-          48.38
+          48.38,
+          49.78
         ],
         "macdHistory": [
           {
@@ -2180,6 +2203,11 @@
             "macd": -81.85531382169484,
             "signal": -151.91560980924606,
             "histogram": 70.06029598755123
+          },
+          {
+            "macd": -69.22084677993917,
+            "signal": -135.3766572033847,
+            "histogram": 66.15581042344553
           }
         ]
       }
