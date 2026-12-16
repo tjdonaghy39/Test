@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T03:30:14.373Z",
+  "timestamp": "2026-12-16T05:21:18.472Z",
   "marketRegime": "RISK_OFF",
   "sentiment": {
     "vix": {
@@ -10,7 +10,7 @@
     },
     "gspc": {
       "value": 6893.46,
-      "ma200": 7374.64,
+      "ma200": 7374.58,
       "ratio": 0.9348,
       "score": -2,
       "bearCross": false
