@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T05:21:18.472Z",
+  "timestamp": "2026-12-16T07:44:04.810Z",
   "marketRegime": "RISK_OFF",
   "sentiment": {
     "vix": {
@@ -16,8 +16,8 @@
       "bearCross": false
     },
     "tnx": {
-      "value": 4.839,
-      "change21d": -0.282,
+      "value": 4.859,
+      "change21d": -0.295,
       "growthScore": 1,
       "valueScore": -1,
       "label": "FALLING"
@@ -32,7 +32,7 @@
       "currency": "GBp",
       "price": 6456,
       "priceGBP": 6456,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "returns": {
         "1W": -1.8,
         "1M": -3.52,
@@ -743,7 +743,7 @@
       "currency": "GBp",
       "price": 5680,
       "priceGBP": 5680,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "returns": {
         "1W": 0.35,
         "1M": -1.22,
@@ -1454,7 +1454,7 @@
       "currency": "GBp",
       "price": 7498,
       "priceGBP": 7498,
-      "marketState": "PREPRE",
+      "marketState": "PRE",
       "returns": {
         "1W": -1.49,
         "1M": -3.56,
