@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-17T17:24:56.594Z",
+  "timestamp": "2026-12-17T20:40:24.238Z",
   "marketRegime": "RISK_OFF",
   "sentiment": {
     "vix": {
-      "value": 20.83,
+      "value": 20.18,
       "band": "ELEVATED",
       "score": -1,
       "trendBonus": 0
     },
     "gspc": {
-      "value": 7161.46,
-      "ma200": 7376.89,
-      "ratio": 0.9708,
+      "value": 7184.5,
+      "ma200": 7377,
+      "ratio": 0.9739,
       "score": -1,
       "bearCross": false
     },
     "tnx": {
-      "value": 4.975,
-      "change21d": -0.091,
+      "value": 4.971,
+      "change21d": -0.095,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
