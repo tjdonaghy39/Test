@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-18T17:02:29.699Z",
+  "timestamp": "2026-12-18T20:40:24.348Z",
   "marketRegime": "RISK_ON",
   "sentiment": {
     "vix": {
-      "value": 18,
+      "value": 17.59,
       "band": "MODERATE",
       "score": 1,
       "trendBonus": 1
     },
     "gspc": {
-      "value": 7308.63,
-      "ma200": 7379.45,
-      "ratio": 0.9904,
+      "value": 7301.42,
+      "ma200": 7379.41,
+      "ratio": 0.9894,
       "score": 0,
       "bearCross": false
     },
     "tnx": {
-      "value": 4.981,
-      "change21d": -0.071,
+      "value": 4.979,
+      "change21d": -0.073,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
@@ -32,7 +32,7 @@
       "currency": "GBp",
       "price": 6730,
       "priceGBP": 6730,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 2.26,
         "1M": 1.78,
@@ -777,7 +777,7 @@
       "currency": "GBp",
       "price": 5828,
       "priceGBP": 5828,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 1.46,
         "1M": 3.57,
@@ -1522,7 +1522,7 @@
       "currency": "GBp",
       "price": 7869,
       "priceGBP": 7869,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 3.51,
         "1M": 3.23,
