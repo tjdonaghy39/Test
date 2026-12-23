@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-23T18:22:05.753Z",
+  "timestamp": "2026-12-23T21:25:31.158Z",
   "marketRegime": "RISK_ON",
   "sentiment": {
     "vix": {
-      "value": 16.2,
+      "value": 15.7,
       "band": "LOW",
       "score": 2,
-      "trendBonus": 0
+      "trendBonus": 1
     },
     "gspc": {
-      "value": 7352.2,
-      "ma200": 7385.24,
-      "ratio": 0.9955,
+      "value": 7378.44,
+      "ma200": 7385.37,
+      "ratio": 0.9991,
       "score": 0,
       "bearCross": false
     },
     "tnx": {
-      "value": 5.034,
-      "change21d": 0.116,
+      "value": 5.028,
+      "change21d": 0.11,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
     },
-    "composite": 2,
+    "composite": 3,
     "label": "MILDLY_BULLISH"
   },
   "etfs": [
@@ -52,8 +52,8 @@
         "relative": 1.66,
         "momentum": 1,
         "technical": 2,
-        "sentimentAdjusted": 1,
-        "total": 5.66
+        "sentimentAdjusted": 1.5,
+        "total": 6.16
       },
       "signal": "STRONG BUY",
       "confidence": "HIGH",
@@ -63,7 +63,7 @@
         "3-month return: +0.6%",
         "RSI 58 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 16.2 — low fear, supportive risk environment"
+        "VIX declining — fear receding, conditions improving"
       ],
       "chartData": {
         "dates": [
@@ -761,8 +761,8 @@
         "relative": 1.49,
         "momentum": 1,
         "technical": 2,
-        "sentimentAdjusted": 1,
-        "total": 5.49
+        "sentimentAdjusted": 1.5,
+        "total": 5.99
       },
       "signal": "STRONG BUY",
       "confidence": "HIGH",
@@ -772,7 +772,7 @@
         "3-month return: -5.1%",
         "RSI 59 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 16.2 — low fear, supportive risk environment"
+        "VIX declining — fear receding, conditions improving"
       ],
       "chartData": {
         "dates": [
@@ -1470,8 +1470,8 @@
         "relative": 1.8,
         "momentum": 2.5,
         "technical": 2,
-        "sentimentAdjusted": 1,
-        "total": 7.3
+        "sentimentAdjusted": 1.5,
+        "total": 7.8
       },
       "signal": "STRONG BUY",
       "confidence": "HIGH",
@@ -1481,7 +1481,7 @@
         "3-month return: -11.7%",
         "RSI 56 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 16.2 — low fear, supportive risk environment"
+        "VIX declining — fear receding, conditions improving"
       ],
       "chartData": {
         "dates": [
