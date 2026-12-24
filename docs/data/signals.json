@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-23T21:25:31.158Z",
+  "timestamp": "2026-12-24T15:28:11.335Z",
   "marketRegime": "RISK_ON",
   "sentiment": {
     "vix": {
-      "value": 15.7,
+      "value": 15.17,
       "band": "LOW",
       "score": 2,
-      "trendBonus": 1
+      "trendBonus": 0
     },
     "gspc": {
-      "value": 7378.44,
-      "ma200": 7385.37,
-      "ratio": 0.9991,
-      "score": 0,
+      "value": 7427.93,
+      "ma200": 7391.32,
+      "ratio": 1.005,
+      "score": 1,
       "bearCross": false
     },
     "tnx": {
-      "value": 5.028,
-      "change21d": 0.11,
+      "value": 5.022,
+      "change21d": 0.174,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
@@ -30,40 +30,41 @@
       "ticker": "IWFQ.L",
       "name": "iShares MSCI World Quality Factor UCITS ETF",
       "currency": "GBp",
-      "price": 6776,
-      "priceGBP": 6776,
-      "marketState": "POSTPOST",
+      "price": 6813,
+      "priceGBP": 6813,
+      "marketState": "POST",
       "returns": {
-        "1W": 3.45,
-        "1M": 5.09,
-        "3M": 0.56
+        "1W": 5.53,
+        "1M": 2.84,
+        "3M": 1.26
       },
       "technicals": {
-        "rsi14": 58.2,
+        "rsi14": 60.2,
         "macd": {
-          "macd": -12.0625,
-          "signal": -24.8927,
-          "histogram": 12.8302
+          "macd": 2.665,
+          "signal": -19.3812,
+          "histogram": 22.0462
         },
-        "priceVs50dma": 1.18,
+        "priceVs50dma": 1.75,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 1.66,
-        "momentum": 1,
+        "relative": 1.88,
+        "momentum": 1.5,
         "technical": 2,
         "sentimentAdjusted": 1.5,
-        "total": 6.16
+        "total": 6.88
       },
       "signal": "STRONG BUY",
       "confidence": "HIGH",
       "reasons": [
         "Above-average relative performance vs peers",
-        "1-month return: +5.1%",
-        "3-month return: +0.6%",
-        "RSI 58 — healthy upward momentum zone",
+        "1-month return: +2.8%",
+        "3-month return: +1.3%",
+        "RSI 60 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX declining — fear receding, conditions improving"
+        "Short-term momentum accelerating above medium-term pace — emerging trend",
+        "VIX 15.17 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -156,7 +157,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "prices": [
           6689,
@@ -248,7 +250,8 @@
           6461,
           6627,
           6729,
-          6776
+          6776,
+          6813
         ],
         "rsiDates": [
           "2026-09-07",
@@ -326,7 +329,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "rsi": [
           43.81,
@@ -404,7 +408,8 @@
           35.41,
           49.31,
           55.63,
-          58.22
+          58.22,
+          60.18
         ],
         "macdHistory": [
           {
@@ -731,6 +736,11 @@
             "macd": -12.062506032534657,
             "signal": -24.89272077854088,
             "histogram": 12.830214746006224
+          },
+          {
+            "macd": 2.665041318457952,
+            "signal": -19.381168359141114,
+            "histogram": 22.046209677599066
           }
         ]
       }
@@ -739,40 +749,40 @@
       "ticker": "IWFV.L",
       "name": "iShares MSCI World Value Factor UCITS ETF",
       "currency": "GBp",
-      "price": 5898,
-      "priceGBP": 5898,
-      "marketState": "POSTPOST",
+      "price": 5910,
+      "priceGBP": 5910,
+      "marketState": "POST",
       "returns": {
-        "1W": 2.5,
-        "1M": 8.46,
-        "3M": -5.15
+        "1W": 4.05,
+        "1M": 5.12,
+        "3M": -4.01
       },
       "technicals": {
-        "rsi14": 58.6,
+        "rsi14": 59.2,
         "macd": {
-          "macd": 15.5643,
-          "signal": -6.6915,
-          "histogram": 22.2558
+          "macd": 24.9972,
+          "signal": -0.3538,
+          "histogram": 25.351
         },
-        "priceVs50dma": 1.98,
+        "priceVs50dma": 2.22,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 1.49,
-        "momentum": 1,
+        "relative": 1.73,
+        "momentum": 1.5,
         "technical": 2,
         "sentimentAdjusted": 1.5,
-        "total": 5.99
+        "total": 6.73
       },
       "signal": "STRONG BUY",
       "confidence": "HIGH",
       "reasons": [
         "Above-average relative performance vs peers",
-        "1-month return: +8.5%",
-        "3-month return: -5.1%",
+        "1-month return: +5.1%",
+        "3-month return: -4.0%",
         "RSI 59 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX declining — fear receding, conditions improving"
+        "VIX 15.17 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -865,7 +875,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "prices": [
           6092,
@@ -957,7 +968,8 @@
           5674,
           5829,
           5850,
-          5898
+          5898,
+          5910
         ],
         "rsiDates": [
           "2026-09-07",
@@ -1035,7 +1047,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "rsi": [
           58.77,
@@ -1113,7 +1126,8 @@
           45.7,
           54.99,
           56.09,
-          58.57
+          58.57,
+          59.19
         ],
         "macdHistory": [
           {
@@ -1440,6 +1454,11 @@
             "macd": 15.564327555730415,
             "signal": -6.691509263037066,
             "histogram": 22.25583681876748
+          },
+          {
+            "macd": 24.99718983933326,
+            "signal": -0.35376944256300025,
+            "histogram": 25.35095928189626
           }
         ]
       }
@@ -1448,40 +1467,40 @@
       "ticker": "IWFM.L",
       "name": "iShares MSCI World Momentum Factor UCITS ETF",
       "currency": "GBp",
-      "price": 7896,
-      "priceGBP": 7896,
-      "marketState": "POSTPOST",
+      "price": 7924.5,
+      "priceGBP": 7924.5,
+      "marketState": "POST",
       "returns": {
-        "1W": 4.05,
-        "1M": 9.27,
-        "3M": -11.73
+        "1W": 5.69,
+        "1M": 4.97,
+        "3M": -10.96
       },
       "technicals": {
-        "rsi14": 55.6,
+        "rsi14": 56.5,
         "macd": {
-          "macd": -19.2635,
-          "signal": -65.1511,
-          "histogram": 45.8876
+          "macd": -0.6739,
+          "signal": -52.2556,
+          "histogram": 51.5817
         },
-        "priceVs50dma": 0.23,
+        "priceVs50dma": 0.79,
         "priceVs200dma": null
       },
       "scores": {
-        "relative": 1.8,
+        "relative": 1.73,
         "momentum": 2.5,
         "technical": 2,
         "sentimentAdjusted": 1.5,
-        "total": 7.8
+        "total": 7.73
       },
       "signal": "STRONG BUY",
       "confidence": "HIGH",
       "reasons": [
         "Above-average relative performance vs peers",
-        "1-month return: +9.3%",
-        "3-month return: -11.7%",
+        "1-month return: +5.0%",
+        "3-month return: -11.0%",
         "RSI 56 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX declining — fear receding, conditions improving"
+        "VIX 15.17 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -1574,7 +1593,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "prices": [
           8903,
@@ -1666,7 +1686,8 @@
           7545,
           7789,
           7829,
-          7896
+          7896,
+          7924.5
         ],
         "rsiDates": [
           "2026-09-07",
@@ -1744,7 +1765,8 @@
           "2026-12-16",
           "2026-12-17",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "rsi": [
           39.53,
@@ -1822,7 +1844,8 @@
           44.24,
           52.38,
           53.58,
-          55.6
+          55.6,
+          56.46
         ],
         "macdHistory": [
           {
@@ -2149,6 +2172,11 @@
             "macd": -19.263483584702044,
             "signal": -65.15108294920476,
             "histogram": 45.88759936450272
+          },
+          {
+            "macd": -0.6739079318440417,
+            "signal": -52.25564794573262,
+            "histogram": 51.58174001388858
           }
         ]
       }
