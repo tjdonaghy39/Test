@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-24T15:28:11.335Z",
+  "timestamp": "2026-12-24T18:01:00.600Z",
   "marketRegime": "RISK_ON",
   "sentiment": {
     "vix": {
-      "value": 15.17,
+      "value": 15.06,
       "band": "LOW",
       "score": 2,
       "trendBonus": 0
     },
     "gspc": {
-      "value": 7427.93,
-      "ma200": 7391.32,
-      "ratio": 1.005,
+      "value": 7431.11,
+      "ma200": 7391.33,
+      "ratio": 1.0054,
       "score": 1,
       "bearCross": false
     },
     "tnx": {
-      "value": 5.022,
-      "change21d": 0.174,
+      "value": 5.028,
+      "change21d": 0.18,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
@@ -32,7 +32,7 @@
       "currency": "GBp",
       "price": 6813,
       "priceGBP": 6813,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 5.53,
         "1M": 2.84,
@@ -64,7 +64,7 @@
         "RSI 60 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
         "Short-term momentum accelerating above medium-term pace — emerging trend",
-        "VIX 15.17 — low fear, supportive risk environment"
+        "VIX 15.06 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -751,7 +751,7 @@
       "currency": "GBp",
       "price": 5910,
       "priceGBP": 5910,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 4.05,
         "1M": 5.12,
@@ -782,7 +782,7 @@
         "3-month return: -4.0%",
         "RSI 59 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 15.17 — low fear, supportive risk environment"
+        "VIX 15.06 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -1469,7 +1469,7 @@
       "currency": "GBp",
       "price": 7924.5,
       "priceGBP": 7924.5,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 5.69,
         "1M": 4.97,
@@ -1500,7 +1500,7 @@
         "3-month return: -11.0%",
         "RSI 56 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 15.17 — low fear, supportive risk environment"
+        "VIX 15.06 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
