@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T21:22:04.329Z",
+  "timestamp": "2026-12-25T15:29:57.622Z",
   "marketRegime": "RISK_ON",
   "sentiment": {
     "vix": {
@@ -32,7 +32,7 @@
       "currency": "GBp",
       "price": 6813,
       "priceGBP": 6813,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "returns": {
         "1W": 5.53,
         "1M": 2.84,
@@ -751,7 +751,7 @@
       "currency": "GBp",
       "price": 5910,
       "priceGBP": 5910,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "returns": {
         "1W": 4.05,
         "1M": 5.12,
@@ -1469,7 +1469,7 @@
       "currency": "GBp",
       "price": 7924.5,
       "priceGBP": 7924.5,
-      "marketState": "POSTPOST",
+      "marketState": "CLOSED",
       "returns": {
         "1W": 5.69,
         "1M": 4.97,
