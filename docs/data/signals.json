@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-29T19:20:24.659Z",
+  "timestamp": "2026-12-29T22:17:28.024Z",
   "marketRegime": "RISK_ON",
   "sentiment": {
     "vix": {
-      "value": 15.72,
+      "value": 15.55,
       "band": "LOW",
       "score": 2,
       "trendBonus": 0
     },
     "gspc": {
-      "value": 7385.94,
-      "ma200": 7398.83,
-      "ratio": 0.9983,
+      "value": 7393.4,
+      "ma200": 7398.87,
+      "ratio": 0.9993,
       "score": 0,
       "bearCross": false
     },
@@ -63,7 +63,7 @@
         "3-month return: +1.7%",
         "RSI 62 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 15.72 — low fear, supportive risk environment"
+        "VIX 15.55 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -762,7 +762,7 @@
         "3-month return: -3.7%",
         "RSI 58 — healthy upward momentum zone",
         "MACD positive but decelerating — watch for reversal",
-        "VIX 15.72 — low fear, supportive risk environment"
+        "VIX 15.55 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
@@ -1462,7 +1462,7 @@
         "3-month return: -10.2%",
         "RSI 58 — healthy upward momentum zone",
         "MACD histogram positive and widening — bullish acceleration",
-        "VIX 15.72 — low fear, supportive risk environment"
+        "VIX 15.55 — low fear, supportive risk environment"
       ],
       "chartData": {
         "dates": [
