@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-31T19:12:22.207Z",
+  "timestamp": "2026-12-31T22:00:16.028Z",
   "marketRegime": "NEUTRAL",
   "sentiment": {
     "vix": {
-      "value": 18.65,
+      "value": 17.69,
       "band": "MODERATE",
       "score": 1,
       "trendBonus": 0
     },
     "gspc": {
-      "value": 7245.26,
-      "ma200": 7404.68,
-      "ratio": 0.9785,
-      "score": -1,
+      "value": 7265.61,
+      "ma200": 7404.78,
+      "ratio": 0.9812,
+      "score": 0,
       "bearCross": true
     },
     "tnx": {
-      "value": 5.206,
-      "change21d": 0.13,
+      "value": 5.2,
+      "change21d": 0.124,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
     },
-    "composite": 0,
+    "composite": 1,
     "label": "NEUTRAL"
   },
   "etfs": [
@@ -52,8 +52,8 @@
         "relative": 1.67,
         "momentum": 1,
         "technical": 1,
-        "sentimentAdjusted": 0,
-        "total": 3.67
+        "sentimentAdjusted": 0.5,
+        "total": 4.17
       },
       "signal": "SELL",
       "confidence": "HIGH",
@@ -762,8 +762,8 @@
         "relative": 1.06,
         "momentum": 1,
         "technical": 0,
-        "sentimentAdjusted": 0,
-        "total": 2.06
+        "sentimentAdjusted": 0.5,
+        "total": 2.56
       },
       "signal": "SELL",
       "confidence": "HIGH",
@@ -1472,8 +1472,8 @@
         "relative": 1.8,
         "momentum": 2.5,
         "technical": 1,
-        "sentimentAdjusted": 0,
-        "total": 5.3
+        "sentimentAdjusted": 0.5,
+        "total": 5.8
       },
       "signal": "SELL",
       "confidence": "HIGH",
