@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-31T16:01:09.782Z",
+  "timestamp": "2026-12-31T19:12:22.207Z",
   "marketRegime": "NEUTRAL",
   "sentiment": {
     "vix": {
-      "value": 18.41,
+      "value": 18.65,
       "band": "MODERATE",
       "score": 1,
       "trendBonus": 0
     },
     "gspc": {
-      "value": 7262.17,
-      "ma200": 7404.76,
-      "ratio": 0.9807,
-      "score": 0,
+      "value": 7245.26,
+      "ma200": 7404.68,
+      "ratio": 0.9785,
+      "score": -1,
       "bearCross": true
     },
     "tnx": {
-      "value": 5.179,
-      "change21d": 0.103,
+      "value": 5.206,
+      "change21d": 0.13,
       "growthScore": 0,
       "valueScore": 0,
       "label": "STABLE"
     },
-    "composite": 1,
+    "composite": 0,
     "label": "NEUTRAL"
   },
   "etfs": [
@@ -32,7 +32,7 @@
       "currency": "GBp",
       "price": 6780.5,
       "priceGBP": 6780.5,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 0.77,
         "1M": 1.61,
@@ -52,8 +52,8 @@
         "relative": 1.67,
         "momentum": 1,
         "technical": 1,
-        "sentimentAdjusted": 0.5,
-        "total": 4.17
+        "sentimentAdjusted": 0,
+        "total": 3.67
       },
       "signal": "SELL",
       "confidence": "HIGH",
@@ -742,7 +742,7 @@
       "currency": "GBp",
       "price": 5845,
       "priceGBP": 5845,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": -0.09,
         "1M": 3.45,
@@ -762,8 +762,8 @@
         "relative": 1.06,
         "momentum": 1,
         "technical": 0,
-        "sentimentAdjusted": 0.5,
-        "total": 2.56
+        "sentimentAdjusted": 0,
+        "total": 2.06
       },
       "signal": "SELL",
       "confidence": "HIGH",
@@ -1452,7 +1452,7 @@
       "currency": "GBp",
       "price": 7929.5,
       "priceGBP": 7929.5,
-      "marketState": "POST",
+      "marketState": "POSTPOST",
       "returns": {
         "1W": 1.28,
         "1M": 6.79,
@@ -1472,8 +1472,8 @@
         "relative": 1.8,
         "momentum": 2.5,
         "technical": 1,
-        "sentimentAdjusted": 0.5,
-        "total": 5.8
+        "sentimentAdjusted": 0,
+        "total": 5.3
       },
       "signal": "SELL",
       "confidence": "HIGH",
